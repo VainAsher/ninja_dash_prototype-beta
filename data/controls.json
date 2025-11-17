@@ -1,0 +1,97 @@
+{
+  "version": "1.0",
+  "description": "Ninja Dash - Data-driven control configuration",
+  "keyboard": {
+    "movement": {
+      "move_left": ["left"],
+      "move_right": ["right"],
+      "crouch_down": ["down"],
+      "jump": ["up", "space"]
+    },
+    "abilities": {
+      "dash": ["lshift"],
+      "shadow_step": ["q"],
+      "grapple": ["e"],
+      "ground_pound": ["lctrl"],
+      "air_dodge": ["c"],
+      "slide": ["v"],
+      "glide": ["hold:space"],
+      "wall_cling": ["hold:left|right"],
+      "time_slow": ["z"],
+      "teleport": ["r"]
+    },
+    "combat": {
+      "melee_attack": ["j", "mouse1"],
+      "ranged_attack": ["k", "mouse2"],
+      "special_attack": ["l"],
+      "block_parry": ["i"]
+    },
+    "ui": {
+      "pause": ["escape"],
+      "inventory": ["tab"],
+      "map": ["m"],
+      "quests": ["n"],
+      "stats": ["p"],
+      "controls_help": ["f1"]
+    },
+    "debug": {
+      "toggle_debug_overlay": ["f3"],
+      "toggle_hitboxes": ["f4"],
+      "reload_level": ["f5"],
+      "toggle_overlay_mode": ["tab"]
+    }
+  },
+  "gamepad": {
+    "movement": {
+      "move": "left_stick",
+      "crouch_down": "left_stick_down",
+      "jump": "a"
+    },
+    "abilities": {
+      "dash": "rb",
+      "shadow_step": "lb",
+      "grapple": "x",
+      "ground_pound": "b",
+      "air_dodge": "y",
+      "time_slow": "left_trigger",
+      "teleport": "right_trigger"
+    },
+    "combat": {
+      "melee_attack": "x",
+      "ranged_attack": "y",
+      "special_attack": "b",
+      "block_parry": "lb"
+    },
+    "ui": {
+      "pause": "start",
+      "inventory": "select",
+      "map": "dpad_up",
+      "quests": "dpad_left",
+      "controls_help": "select+start"
+    }
+  },
+  "display_names": {
+    "space": "Space",
+    "lshift": "Left Shift",
+    "rshift": "Right Shift",
+    "lctrl": "Left Ctrl",
+    "rctrl": "Right Ctrl",
+    "escape": "Esc",
+    "tab": "Tab",
+    "mouse1": "Left Click",
+    "mouse2": "Right Click",
+    "a": "A",
+    "d": "D",
+    "s": "S",
+    "w": "W",
+    "left": "←",
+    "right": "→",
+    "up": "↑",
+    "down": "↓",
+    "f1": "F1",
+    "f2": "F2",
+    "f3": "F3",
+    "f4": "F4",
+    "f5": "F5"
+  }
+}
